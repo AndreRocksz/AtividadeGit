@@ -1,0 +1,77 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #0064fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background: #f80000;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 4px 15px rgba(255, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+h2 {
+    margin-bottom: 20px;
+    color: #fc0000;
+}
+label {
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: bold;
+    color: #444;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ff0000;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #5c7cfa;
+    outline: none;
+}
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #5c7cfa;
+    color: #fff;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #f107d26e;
+}
+#resultado {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #0623ff;
+    padding: 15px;
+    border-radius: 10px;
+    color: #333;
+}
